@@ -1,0 +1,24 @@
+// ...existing code...
+# bin and obj folders
+bin/
+obj/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE / Editor folders
+.vs/
+.vscode/
+
+# Build results
+Ddebug/
+Release/
+x64/
+x86/
+build/
+bld/
+Out/
